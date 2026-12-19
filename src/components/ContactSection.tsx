@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Send, Linkedin, Github, Mail, Instagram, Calendar, Clock } from "lucide-react";
+import { Send, Linkedin, Github, Instagram, Calendar, Clock } from "lucide-react";
 import { toast } from "sonner";
 
 const ContactSection = () => {
@@ -257,20 +257,11 @@ const ContactSection = () => {
               <h3 className="text-xl font-semibold mb-6 text-foreground">Contact Information</h3>
               <div className="space-y-4">
                 <div className="flex items-center gap-3">
-                  <Mail className="text-primary" size={20} />
-                  <div>
-                    <p className="font-medium text-foreground">Email</p>
-                    <a href="mailto:contact@sagarkarmakar.dev" className="text-primary hover:text-primary/80 transition-colors">
-                      contact@sagarkarmakar.dev
-                    </a>
-                  </div>
-                </div>
-                <div className="flex items-center gap-3">
                   <Linkedin className="text-primary" size={20} />
                   <div>
                     <p className="font-medium text-foreground">LinkedIn</p>
-                    <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary/80 transition-colors">
-                      linkedin.com/in/sagarkarmakar
+                    <a href="https://www.linkedin.com/in/sagar-karmakar-software-dev" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary/80 transition-colors">
+                      linkedin.com/in/sagar-karmakar-software-dev
                     </a>
                   </div>
                 </div>
@@ -278,8 +269,8 @@ const ContactSection = () => {
                   <Github className="text-primary" size={20} />
                   <div>
                     <p className="font-medium text-foreground">GitHub</p>
-                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary/80 transition-colors">
-                      github.com/sagarkarmakar
+                    <a href="https://github.com/Sagar3039" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary/80 transition-colors">
+                      github.com/Sagar3039
                     </a>
                   </div>
                 </div>
@@ -287,8 +278,8 @@ const ContactSection = () => {
                   <Instagram className="text-primary" size={20} />
                   <div>
                     <p className="font-medium text-foreground">Instagram</p>
-                    <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary/80 transition-colors">
-                      @sagarkarmakar
+                    <a href="https://www.instagram.com/_sagar__karmakar_" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary/80 transition-colors">
+                      @_sagar__karmakar_
                     </a>
                   </div>
                 </div>
@@ -302,9 +293,8 @@ const ContactSection = () => {
               </p>
               <div className="space-y-2 text-foreground">
                 <p>• Web Development</p>
-                <p>• Mobile App Development</p>
-                <p>• UI/UX Design</p>
-                <p>• Technical Consulting</p>
+                <p>• Desktop App Development</p>
+                <p>• WordPress</p>
               </div>
             </div>
           </div>

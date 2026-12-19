@@ -3,16 +3,15 @@ import { ArrowDown, Download, Github, Linkedin, Twitter, Instagram } from "lucid
 import { useState, useEffect } from "react";
 
 const specialties = [
-  "Full Stack Development",
-  "Android Enthusiast",
-  "UI/UX Design"
+  "Web Applications",
+  "Desktop Applications"
 ];
 
 const HeroSection = ({ setShowNavbar }: { setShowNavbar: (v: boolean) => void }) => {
   const [text, setText] = useState("");
   const [isTyping, setIsTyping] = useState(true);
   const [currentText, setCurrentText] = useState(0);
-  const textOptions = ["Full Stack Developer", "Android Enthusiast"];
+  const textOptions = ["Software Engineer"];
   const typingSpeed = 100; // milliseconds per character
   const eraseSpeed = 50; // milliseconds per character
   const delayBeforeErasing = 1500; // delay before erasing
@@ -26,7 +25,7 @@ const HeroSection = ({ setShowNavbar }: { setShowNavbar: (v: boolean) => void })
   // Calculate total animation time for all letters
   const name1 = "SAGAR";
   const name2 = "KARMAKAR";
-  const title = "FULL STACK DEVELOPER";
+  const title = "SOFTWARE ENGINEER";
   const letterStagger = 40; // ms
   const letterAnimDuration = 700; // ms
   const totalLetterAnim = (Math.max(name1.length, name2.length, title.length) - 1) * letterStagger + letterAnimDuration;
@@ -124,10 +123,10 @@ const HeroSection = ({ setShowNavbar }: { setShowNavbar: (v: boolean) => void })
             style={{ objectPosition: "center top" }}
           />
           <h1 className="text-3xl xs:text-4xl font-extrabold uppercase text-black dark:text-white mb-2 tracking-wide animate-fling-in-left animate-delay-1100">Sagar Karmakar</h1>
-          <h2 className="text-lg xs:text-xl font-semibold uppercase text-black/80 dark:text-white/80 mb-4 tracking-wider animate-fling-in-right animate-delay-1400">Full Stack Developer</h2>
+          <h2 className="text-lg xs:text-xl font-semibold uppercase text-black/80 dark:text-white/80 mb-4 tracking-wider animate-fling-in-right animate-delay-1400">Software Engineer</h2>
           <div className="w-16 h-0.5 bg-red-200 dark:bg-red-800 rounded-full mb-4 animate-fling-in-top animate-delay-1700"></div>
           <span className="text-xs xs:text-sm font-medium uppercase text-black/70 dark:text-white/70 tracking-widest mb-4 animate-fling-in-bottom animate-delay-2000">
-            Full Stack <span className="text-red-500">·</span> Android <span className="text-red-500">·</span> UI/UX
+            React <span className="text-red-500">·</span> TypeScript <span className="text-red-500">·</span> Firebase
           </span>
           {/* Download Resume Button */}
           <button
@@ -184,8 +183,8 @@ const HeroSection = ({ setShowNavbar }: { setShowNavbar: (v: boolean) => void })
       </div>
       <div className={`hidden lg:block absolute right-8 bottom-8 text-right text-lg text-black/80 dark:text-white/80 font-medium z-30 flex flex-col items-end space-y-2 transition-opacity duration-300 ${showOtherElements ? 'smooth-slide-in-right letter-delay-6' : 'opacity-0'}`}>
         <ul className="space-y-2 mb-2">
-          <li className="uppercase tracking-widest">/Full Stack Development</li>
-          <li className="uppercase tracking-widest">/Android Enthusiast</li>
+          <li className="uppercase tracking-widest">/Web Applications</li>
+          <li className="uppercase tracking-widest">/Desktop Applications</li>
           <li>
             <button
               onClick={() => {

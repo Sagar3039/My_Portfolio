@@ -19,12 +19,11 @@ const AboutSection = () => {
           {/* About content */}
           <div className="animate-fade-in">
             <h3 className="text-2xl font-bold mb-4">Sagar Karmakar</h3>
-            <h4 className="text-xl text-primary mb-6">Full Stack Developer & Android Enthusiast</h4>
+            <h4 className="text-xl text-primary mb-6">Software Engineer</h4>
             
             <p className="text-gray-600 dark:text-gray-400 mb-6">
-              I'm a passionate developer with extensive experience in both front-end and back-end technologies. 
-              I love creating elegant solutions to complex problems and building applications that provide 
-              exceptional user experiences.
+              I'm a software engineer at Nirjan International. My projects include a desktop AI assistant, 
+              a quick-commerce platform built in a two-person team, and a management system for small academies.
             </p>
             
             <div className="space-y-6">
@@ -35,7 +34,7 @@ const AboutSection = () => {
                 <div>
                   <h5 className="font-semibold mb-1">Education</h5>
                   <p className="text-gray-600 dark:text-gray-400 text-sm">
-                    BCA (Bachelor of Computer Applications) from Midnapore College(autonomus) 2023-2027
+                    BCA (Bachelor of Computer Applications) from Midnapore College (Autonomous), 2023-2026
                   </p>
                 </div>
               </div>
@@ -47,7 +46,9 @@ const AboutSection = () => {
                 <div>
                   <h5 className="font-semibold mb-1">Experience</h5>
                   <p className="text-gray-600 dark:text-gray-400 text-sm">
-                    2+ years of experience in software development, specializing in full-stack and Android development.
+                    Software Engineer, Nirjan International (Aug 2026 - Present)
+                    <br />
+                    WordPress Developer (Apprentice), Elegant Pro Designs (Jul - Aug 2024)
                   </p>
                 </div>
               </div>
@@ -59,7 +60,7 @@ const AboutSection = () => {
                 <div>
                   <h5 className="font-semibold mb-1">Interests</h5>
                   <p className="text-gray-600 dark:text-gray-400 text-sm">
-                    When I'm not coding, I enjoy exploring new technologies, contributing to open-source projects, and outdoor activities.
+                    When I'm not coding, I enjoy exploring new technologies and outdoor activities.
                   </p>
                 </div>
               </div>

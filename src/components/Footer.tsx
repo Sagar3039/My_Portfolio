@@ -1,4 +1,4 @@
-import { ArrowUp, Github, Linkedin, Mail, Twitter } from "lucide-react";
+import { ArrowUp, Github, Instagram, Linkedin } from "lucide-react";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -26,7 +26,7 @@ const Footer = () => {
           <div className="flex flex-col items-center md:items-end">
             <div className="flex space-x-4 mb-4">
               <a
-                href="https://github.com/"
+                href="https://github.com/Sagar3039"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-2 rounded-full border border-border hover:border-primary transition-colors hover:text-primary hover:rotate-6 hover:scale-110 transition-all social-icon-hover"
@@ -35,7 +35,7 @@ const Footer = () => {
                 <Github size={18} />
               </a>
               <a
-                href="https://linkedin.com/"
+                href="https://www.linkedin.com/in/sagar-karmakar-software-dev"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-2 rounded-full border border-border social-icon-hover"
@@ -44,20 +44,13 @@ const Footer = () => {
                 <Linkedin size={18} />
               </a>
               <a
-                href="https://twitter.com/"
+                href="https://www.instagram.com/_sagar__karmakar_"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-2 rounded-full border border-border social-icon-hover"
-                aria-label="Twitter"
+                aria-label="Instagram"
               >
-                <Twitter size={18} />
-              </a>
-              <a
-                href="mailto:contact@sagarkarmakar.dev"
-                className="p-2 rounded-full border border-border social-icon-hover"
-                aria-label="Email"
-              >
-                <Mail size={18} />
+                <Instagram size={18} />
               </a>
             </div>
 

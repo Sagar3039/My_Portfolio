@@ -6,7 +6,7 @@ interface Project {
   id: number;
   title: string;
   description: string;
-  image: string;
+  image?: string;
   tech: string[];
   github?: string;
   demo?: string;
@@ -19,62 +19,25 @@ const ProjectsSection = () => {
   const projects: Project[] = [
     {
       id: 1,
-      title: "MEME Application",
-      description: "It's a MEME application what use reddid API to get MEME and show like insta",
-      image: "/images/project-chat.png",
-      tech: ["Kotlin", "XML", "API"],
-      github: "https://github.com/Sagar3039/MEME_SHARE",
-      // demo: "https://demo.com",
+      title: "Bob AI Assistant",
+      description: "A desktop AI assistant for Windows. It chats through Ollama, transcribes speech with Whisper, replies by voice, and remembers goals and preferences across sessions.",
+      tech: ["Electron", "React", "Vite", "Ollama", "Whisper", "Edge TTS"],
       featured: true,
     },
     {
       id: 2,
-      title: "E-commerce Web App",
-      description: "A fully functional online store with product listings, shopping cart, payment gateway integration, and user authentication.",
-      image: "/images/project-ecommerce.png",
-      tech: ["React", "Redux", "Node.js", "Express", "MongoDB", "Stripe"],
-      github: "https://github.com/Sagar3039/my-mart-shopping",
-      demo: "https://sage-gecko-c9310a.netlify.app/",
+      title: "QuickMart",
+      description: "A quick-commerce web platform built as a two-person team project. The customer app has search, cart, checkout, map-based delivery addresses and order tracking; the admin panel covers products, stock, orders, riders, promotions and analytics.",
+      tech: ["React", "TypeScript", "Vite", "Tailwind CSS", "Firebase", "Leaflet"],
       featured: true,
     },
     {
       id: 3,
-      title: "Portfolio Website",
-      description: "My old portfolio website showcasing my projects and skills.",
-      image: "/images/project-portfolio.png",
-      tech: ["React", "Tailwind CSS", "JavaScript", "Vite"],
-      github: "https://github.com/Sagar3039/2nd_portfolio",
-      demo: "https://sagarportfolio2004.netlify.app/",
+      title: "Academy ERP",
+      description: "A management system for small academies (Class 1-12) covering admissions, teachers, batches, attendance, fees and reports. Admin-only access is enforced by Firestore security rules.",
+      tech: ["React", "Vite", "Firebase Auth", "Cloud Firestore"],
       featured: true,
     },
-    {
-      id: 4,
-      title: "Task Management App",
-      description: "A Modern UI task management application with drag and drop functionality.",
-      image: "/images/project-task.png",
-      tech: [
-        "React",
-        "TypeScript",
-        "Tailwind CSS",
-        "Vite",
-        "PostCSS",
-        
-      ],
-      github: "https://github.com/Sagar3039/taskify",
-      demo: "https://jazzy-lolly-edbac5.netlify.app/",
-      featured: false,
-    },
-    {
-      id: 5,
-      title: "Job Ninja Web App",
-      description: "A website for searching job for users and posting jobs for recruters",
-      image: "/images/project-jobNinja.png",
-      tech: ["React Native", "Weather API", "Geolocation"],
-      github: "https://github.com/Sagar3039/JobNinja",
-      demo: "https://stellular-semolina-9028db.netlify.app/",
-      featured: false,
-    },
-    
   ];
 
   const filteredProjects = filter === "all" 
